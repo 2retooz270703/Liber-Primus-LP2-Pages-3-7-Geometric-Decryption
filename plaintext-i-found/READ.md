@@ -17,4 +17,4 @@ The selected reconstruction reproduces the exact report-score distribution in th
 
 Blue marks identify the selected physical key nodes. Green marks identify the alternate diagonal J–OE–T, which gives the same derived key as the horizontal J–I–T. Purple marks identify ciphertext/route positions.
 
-The selected route is unique under the fixed positions, phase schedule, eight-direction node definition and seven fully matching geometric checks (11, 13, 14, 21, 22, 25, 26). The full archived report profile also matches. Read the [audit](../KEY-PLACEMENT-AUDIT.md) for the scope of the broader search and the limits of this result.
+The selected route is unique under the fixed positions, phase schedule, eight-direction node definition and seven fully matching geometric checks (11, 13, 14, 21, 22, 25, 26). The full archived report profile also matches.
