@@ -20,8 +20,6 @@ Each key comes from three runes on the map. I call the rotation of the key its *
 | Recorded phase transitions matched   | **38/38** | **7/7**        |
 | Phase-2 keys with a totient GCD of 2 | 9/9       | 2/2 (reported) |
 
-I can show the [first two blocks](#the-first-two-blocks) rune by rune. For the other six, my notes record the ciphertext positions and phases but lack the full set of keys. That limits what the [Python checks](#python-checks) can establish.
-
 ## Contents
 
 - **The maps** · [From MAP to page 3](#from-map-to-page-3) · [The two opening nodes](#the-two-opening-nodes) · [The first two blocks](#the-first-two-blocks)
