@@ -66,8 +66,6 @@ The proposed sentence on page 3 has a GP sum of **897**. That is the product of 
 
 **39 × 23 = 897**
 
-<summary><strong>Rune counts, index sums, and GP sums by block</strong></summary>
-
 | Block       | Runes          | Index sum | GP sum  |
 | :---------- | :------------- | --------: | ------: |
 | THE         | TH E           | 20        | 72      |
