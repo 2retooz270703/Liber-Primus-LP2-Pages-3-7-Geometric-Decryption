@@ -1,6 +1,14 @@
+I applied the same decryption method to page 3.
 
+The matrix on page 3 consists of 119 runes, which is exactly a 17×7 matrix.
 
----
+If we take the first block as absolute positions 1, 2, then using the same phase prediction algorithm (the absolute cells of the current ciphertext block after rotation indicate the phase of the next key), as well as the same prediction of the next key’s axis, I was able to recover the following continuation:
+
+THE THING I ASK OF YOU IS TO BE FREE.
+
+Not only did I obtain meaningful English text using the old rules and predictions, but it also turned out to be semantically connected to the previous phrase GO DO AS I ASK DIE.
+
+Moreover, it turned out to be connected to it numerologically as well:
 
 ### Why 17 columns and 7 rows?
 
