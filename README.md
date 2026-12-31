@@ -18,8 +18,6 @@ The word **MAP** belongs to the [MAP LIFE block](https://github.com/2retooz27070
 
 That sum caught my attention because page 3 contains exactly 119 runes once the separators are removed. I kept the original reading order and laid out the runes in seven rows of 17.
 
-My proposed reading of pages 0–2 is 118 runes long. I also noted a **J** at position 119 on the original map. The [node comparison](#the-shared-node-and-position-336) places the **J** of **J–OE–T** at position 120.
-
 ### The last word and the first key
 
 My preferred ending for pages 0–2 is **DIE**. The first key on page 3, **E–OE–J**, has exactly the same index sum and GP sum as that word.
